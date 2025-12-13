@@ -1,6 +1,6 @@
 # Sistemas Distribuídos: Algoritmos em Kubernetes
 
-##Autor: Francisca Paula de Souza Braz
+## Autor: Francisca Paula de Souza Braz
 
 Este repositório contém a implementação prática de algoritmos fundamentais de Sistemas Distribuídos, desenvolvidos em **Python (Flask)** e orquestrados em um cluster **Kubernetes** (utilizando Minikube).
 
