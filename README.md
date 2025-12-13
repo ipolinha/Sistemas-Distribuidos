@@ -9,7 +9,7 @@ Este repositório armazena os códigos, atividades práticas e trabalhos desenvo
 
 ##  Conteúdo
 ![Diagrama de Consistência](./photo.png)
-
+##### Imagem gerado por IA
 ### 1. Algoritmos Distribuídos com Kubernetes
 Implementação e orquestração de algoritmos clássicos utilizando **Minikube**.
 * **Multicast:** Implementação de comunicação em grupo com ordenação total.
