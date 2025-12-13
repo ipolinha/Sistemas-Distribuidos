@@ -1,10 +1,12 @@
 # Sistemas Distribuídos: Algoritmos em Kubernetes
 
+##Autor: Francisca Paula de Souza Braz
+
 Este repositório contém a implementação prática de algoritmos fundamentais de Sistemas Distribuídos, desenvolvidos em **Python (Flask)** e orquestrados em um cluster **Kubernetes** (utilizando Minikube).
 
 O objetivo é demonstrar a coordenação entre processos concorrentes em um ambiente distribuído.
 
-## 🚀 Algoritmos Implementados
+## Algoritmos Implementados
 
 O sistema instancia 3 nós (`dist-node-0`, `dist-node-1`, `dist-node-2`) que implementam os seguintes protocolos:
 
@@ -20,23 +22,23 @@ O sistema instancia 3 nós (`dist-node-0`, `dist-node-1`, `dist-node-2`) que imp
 * **Algoritmo:** Valentão (Bully Algorithm).
 * **Funcionamento:** Permite que o sistema eleja automaticamente um coordenador quando necessário. O processo com o maior ID ativo assume a liderança.
 
----
 
-## 🛠️ Tecnologias Utilizadas
+
+## Tecnologias Utilizadas
 
 * **Linguagem:** Python 3.9
 * **API:** Flask
 * **Orquestração:** Kubernetes (StatefulSet)
 * **Ambiente de Desenvolvimento:** Minikube / Docker
 
-## 📋 Pré-requisitos
+## Pré-requisitos
 
 Para executar este projeto, você precisará de:
 * [Docker](https://www.docker.com/)
 * [Minikube](https://minikube.sigs.k8s.io/)
 * [Kubectl](https://kubernetes.io/docs/tasks/tools/)
 
----
+
 
 ## ⚙️ Como Executar
 
@@ -93,12 +95,8 @@ Bash
 kubectl exec dist-node-0 -- curl -X POST http://localhost:5000/election/start
 ```
 
-📂 Estrutura de Arquivos
-app.py: Código fonte da aplicação (Lógica dos algoritmos e API REST).
+Estrutura de Arquivos
+- app.py: Código fonte da aplicação (Lógica dos algoritmos e API REST).
+- Dockerfile: Arquivo de imagem com Python, Flask e configurações de ambiente (PYTHONUNBUFFERED).
+- k8s-distribuidos.yaml: Manifestos do Kubernetes (Service Headless e StatefulSet).
 
-Dockerfile: Arquivo de imagem com Python, Flask e configurações de ambiente (PYTHONUNBUFFERED).
-
-k8s-distribuidos.yaml: Manifestos do Kubernetes (Service Headless e StatefulSet).
-
-👤 Autor
-Desenvolvido por Francisca Paula de Souza Braz
