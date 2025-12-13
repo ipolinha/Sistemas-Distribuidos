@@ -40,7 +40,7 @@ Para executar este projeto, você precisará de:
 
 
 
-## ⚙️ Como Executar
+## Como Executar
 
 Siga os passos abaixo para subir o cluster localmente.
 
@@ -71,7 +71,7 @@ Aguarde até que todos os pods estejam com status Running:
 
 kubectl get pods -w
 ```
-🧪 Como Testar
+Como Testar
 Abra dois terminais. No Terminal 1, monitore os logs para ver os algoritmos funcionando:
 ```powershell
 kubectl logs -f dist-node-0
