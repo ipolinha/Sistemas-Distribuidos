@@ -2,6 +2,9 @@
 
 ## Autor: Francisca Paula de Souza Braz
 
+## Link Do video de Demostação: https://drive.google.com/file/d/1hpTdA0ReZyaa04JVCIyEpicgBnasnHrb/view
+
+
 Este repositório contém a implementação prática de algoritmos fundamentais de Sistemas Distribuídos, desenvolvidos em **Python (Flask)** e orquestrados em um cluster **Kubernetes** (utilizando Minikube).
 
 O objetivo é demonstrar a coordenação entre processos concorrentes em um ambiente distribuído.
@@ -101,4 +104,3 @@ Estrutura de Arquivos
 - k8s-distribuidos.yaml: Manifestos do Kubernetes (Service Headless e StatefulSet).
 
 
-Link de demostração: https://drive.google.com/file/d/1hpTdA0ReZyaa04JVCIyEpicgBnasnHrb/view
