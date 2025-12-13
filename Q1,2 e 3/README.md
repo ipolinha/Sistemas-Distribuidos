@@ -1,4 +1,4 @@
-# Sistemas Distribuídos: Algoritmos em Kubernetes
+# Sistemas Distribuídos: Algoritmos em Kubernetes 
 
 ## Autor: Francisca Paula de Souza Braz
 
