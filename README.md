@@ -8,6 +8,7 @@ Este repositório armazena os códigos, atividades práticas e trabalhos desenvo
 * **Semestre:** 2025.2
 
 ##  Conteúdo
+![Diagrama de Consistência](./photo.png)
 
 ### 1. Algoritmos Distribuídos com Kubernetes
 Implementação e orquestração de algoritmos clássicos utilizando **Minikube**.
