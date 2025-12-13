@@ -100,3 +100,5 @@ Estrutura de Arquivos
 - Dockerfile: Arquivo de imagem com Python, Flask e configurações de ambiente (PYTHONUNBUFFERED).
 - k8s-distribuidos.yaml: Manifestos do Kubernetes (Service Headless e StatefulSet).
 
+
+Link de demostração: https://drive.google.com/file/d/1hpTdA0ReZyaa04JVCIyEpicgBnasnHrb/view
